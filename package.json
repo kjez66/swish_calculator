@@ -17,12 +17,12 @@
     "qrcode-generator": "2.0.4"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.6",
-    "@cloudflare/vitest-plugin": "^1.7.0",
-    "acorn": "8.19.0",
+    "@biomejs/biome": "2.6.11",
+    "@cloudflare/vitest-plugin": "^1.11.3",
+    "acorn": "8.19.2",
     "jsqr": "1.4.0",
-    "vitest": "^5.1.0",
-    "wrangler": "^4.149.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.173.1"
   },
   "allowScripts": {
     "workerd@1.20261023.1": true
