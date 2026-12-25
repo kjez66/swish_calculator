@@ -18,11 +18,11 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
-    "@cloudflare/vitest-plugin": "^1.11.3",
+    "@cloudflare/vitest-plugin": "^1.13.2",
     "acorn": "8.19.2",
     "jsqr": "1.4.0",
     "vitest": "^5.1.2",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.2"
   },
   "allowScripts": {
     "workerd@1.20261023.1": true
